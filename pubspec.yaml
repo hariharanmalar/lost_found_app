@@ -1,0 +1,46 @@
+name: find_it
+description: "Find It! - Lost and Found Mobile Application"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  firebase_core: ^3.11.0
+  firebase_auth: ^5.5.0
+  cloud_firestore: ^5.6.3
+  firebase_storage: ^12.4.3
+  firebase_messaging: ^15.2.10
+  flutter_local_notifications: ^18.0.1
+  image_picker: ^1.1.2
+  intl: ^0.20.2
+  provider: ^6.1.2
+  url_launcher: ^6.3.0
+  connectivity_plus: ^6.1.1
+  geolocator: ^13.0.2
+  google_mlkit_image_labeling: ^0.12.0
+  google_maps_flutter: ^2.10.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: "ic_launcher"
+  ios: false
+  image_path: "assets/logo.webp"
+
+flutter:
+  generate: true
+  uses-material-design: true
+  assets:
+    - assets/logo.webp
